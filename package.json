@@ -4,8 +4,8 @@
   "description": "API REST para CEMAC con autenticación Firebase y gestión de inventario",
   "main": "index.js",
   "engines": {
-    "node": "20.x",
-    "pnpm": ">=8.0.0"
+    "node": "26.x",
+    "pnpm": ">=10.17.0"
   },
   "scripts": {
     "start": "node index.js",
